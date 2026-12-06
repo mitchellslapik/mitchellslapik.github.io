@@ -12,7 +12,7 @@ profile:
 
 news: false
 selected_papers: true
-social: false
+social: true
 ---
 
 <p>
